@@ -1,0 +1,228 @@
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /mac_pkg
+=== Design Unit: work.mac_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na    95.55%
+        Coverpoints/Crosses          5        na        na        na
+            Covergroup Bins         21        19         2    90.47%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /mac_pkg/mac_scoreboard/cg                       95.55%        100          -    Uncovered            
+    covered/total bins:                                    19         21          -                      
+    missing/total bins:                                     2         21          -                      
+    % Hit:                                             90.47%        100          -                      
+    Coverpoint cp_x                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            8          1          -    Covered              
+        bin max                                            20          1          -    Covered              
+        bin mid                                           140          1          -    Covered              
+    Coverpoint cp_w                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            8          1          -    Covered              
+        bin max                                            20          1          -    Covered              
+        bin mid                                           140          1          -    Covered              
+    Coverpoint cp_pass                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin pass                                          164          1          -    Covered              
+        bin fail                                            4          1          -    Covered              
+    Cross xw_cross                                     77.77%        100          -    Uncovered            
+        covered/total bins:                                 7          9          -                      
+        missing/total bins:                                 2          9          -                      
+        % Hit:                                         77.77%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <mid,mid>                                 120          1          -    Covered              
+            bin <max,mid>                                  16          1          -    Covered              
+            bin <zero,mid>                                  4          1          -    Covered              
+            bin <mid,max>                                  16          1          -    Covered              
+            bin <max,max>                                   4          1          -    Covered              
+            bin <mid,zero>                                  4          1          -    Covered              
+            bin <zero,zero>                                 4          1          -    Covered              
+            bin <zero,max>                                  0          1          1    ZERO                 
+            bin <max,zero>                                  0          1          1    ZERO                 
+    Cross x_pass_cross                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <zero,fail>                                 4          1          -    Covered              
+            bin <mid,pass>                                140          1          -    Covered              
+            bin <max,pass>                                 20          1          -    Covered              
+            bin <zero,pass>                                 4          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin max_fail                             0                     -    ZERO                 
+            ignore_bin mid_fail                             0                     -    ZERO                 
+ Covergroup instance \/mac_pkg::mac_scoreboard::cg  
+                                                       95.55%        100          -    Uncovered            
+    covered/total bins:                                    19         21          -                      
+    missing/total bins:                                     2         21          -                      
+    % Hit:                                             90.47%        100          -                      
+    Coverpoint cp_x                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            8          1          -    Covered              
+        bin max                                            20          1          -    Covered              
+        bin mid                                           140          1          -    Covered              
+    Coverpoint cp_w                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            8          1          -    Covered              
+        bin max                                            20          1          -    Covered              
+        bin mid                                           140          1          -    Covered              
+    Coverpoint cp_pass                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin pass                                          164          1          -    Covered              
+        bin fail                                            4          1          -    Covered              
+    Cross xw_cross                                     77.77%        100          -    Uncovered            
+        covered/total bins:                                 7          9          -                      
+        missing/total bins:                                 2          9          -                      
+        % Hit:                                         77.77%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <mid,mid>                                 120          1          -    Covered              
+            bin <max,mid>                                  16          1          -    Covered              
+            bin <zero,mid>                                  4          1          -    Covered              
+            bin <mid,max>                                  16          1          -    Covered              
+            bin <max,max>                                   4          1          -    Covered              
+            bin <mid,zero>                                  4          1          -    Covered              
+            bin <zero,zero>                                 4          1          -    Covered              
+            bin <zero,max>                                  0          1          1    ZERO                 
+            bin <max,zero>                                  0          1          1    ZERO                 
+    Cross x_pass_cross                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <zero,fail>                                 4          1          -    Covered              
+            bin <mid,pass>                                140          1          -    Covered              
+            bin <max,pass>                                 20          1          -    Covered              
+            bin <zero,pass>                                 4          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin max_fail                             0                     -    ZERO                 
+            ignore_bin mid_fail                             0                     -    ZERO                 
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /mac_pkg/mac_scoreboard/cg                       95.55%        100          -    Uncovered            
+    covered/total bins:                                    19         21          -                      
+    missing/total bins:                                     2         21          -                      
+    % Hit:                                             90.47%        100          -                      
+    Coverpoint cp_x                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            8          1          -    Covered              
+        bin max                                            20          1          -    Covered              
+        bin mid                                           140          1          -    Covered              
+    Coverpoint cp_w                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            8          1          -    Covered              
+        bin max                                            20          1          -    Covered              
+        bin mid                                           140          1          -    Covered              
+    Coverpoint cp_pass                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin pass                                          164          1          -    Covered              
+        bin fail                                            4          1          -    Covered              
+    Cross xw_cross                                     77.77%        100          -    Uncovered            
+        covered/total bins:                                 7          9          -                      
+        missing/total bins:                                 2          9          -                      
+        % Hit:                                         77.77%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <mid,mid>                                 120          1          -    Covered              
+            bin <max,mid>                                  16          1          -    Covered              
+            bin <zero,mid>                                  4          1          -    Covered              
+            bin <mid,max>                                  16          1          -    Covered              
+            bin <max,max>                                   4          1          -    Covered              
+            bin <mid,zero>                                  4          1          -    Covered              
+            bin <zero,zero>                                 4          1          -    Covered              
+            bin <zero,max>                                  0          1          1    ZERO                 
+            bin <max,zero>                                  0          1          1    ZERO                 
+    Cross x_pass_cross                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <zero,fail>                                 4          1          -    Covered              
+            bin <mid,pass>                                140          1          -    Covered              
+            bin <max,pass>                                 20          1          -    Covered              
+            bin <zero,pass>                                 4          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin max_fail                             0                     -    ZERO                 
+            ignore_bin mid_fail                             0                     -    ZERO                 
+ Covergroup instance \/mac_pkg::mac_scoreboard::cg  
+                                                       95.55%        100          -    Uncovered            
+    covered/total bins:                                    19         21          -                      
+    missing/total bins:                                     2         21          -                      
+    % Hit:                                             90.47%        100          -                      
+    Coverpoint cp_x                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            8          1          -    Covered              
+        bin max                                            20          1          -    Covered              
+        bin mid                                           140          1          -    Covered              
+    Coverpoint cp_w                                   100.00%        100          -    Covered              
+        covered/total bins:                                 3          3          -                      
+        missing/total bins:                                 0          3          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin zero                                            8          1          -    Covered              
+        bin max                                            20          1          -    Covered              
+        bin mid                                           140          1          -    Covered              
+    Coverpoint cp_pass                                100.00%        100          -    Covered              
+        covered/total bins:                                 2          2          -                      
+        missing/total bins:                                 0          2          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin pass                                          164          1          -    Covered              
+        bin fail                                            4          1          -    Covered              
+    Cross xw_cross                                     77.77%        100          -    Uncovered            
+        covered/total bins:                                 7          9          -                      
+        missing/total bins:                                 2          9          -                      
+        % Hit:                                         77.77%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <mid,mid>                                 120          1          -    Covered              
+            bin <max,mid>                                  16          1          -    Covered              
+            bin <zero,mid>                                  4          1          -    Covered              
+            bin <mid,max>                                  16          1          -    Covered              
+            bin <max,max>                                   4          1          -    Covered              
+            bin <mid,zero>                                  4          1          -    Covered              
+            bin <zero,zero>                                 4          1          -    Covered              
+            bin <zero,max>                                  0          1          1    ZERO                 
+            bin <max,zero>                                  0          1          1    ZERO                 
+    Cross x_pass_cross                                100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        Auto, Default and User Defined Bins:
+            bin <zero,fail>                                 4          1          -    Covered              
+            bin <mid,pass>                                140          1          -    Covered              
+            bin <max,pass>                                 20          1          -    Covered              
+            bin <zero,pass>                                 4          1          -    Covered              
+        Illegal and Ignore Bins:
+            ignore_bin max_fail                             0                     -    ZERO                 
+            ignore_bin mid_fail                             0                     -    ZERO                 
+
+TOTAL COVERGROUP COVERAGE: 95.55%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 95.55%
+

@@ -1,0 +1,187 @@
+# 
+# 
+# 
+# 
+# //  Questa Sim-64
+# //  Version 2021.3_1 linux_x86_64 Aug 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# Errors: 0, Warnings: 1
+# QuestaSim-64 vmap 2021.3_1 Lib Mapping Utility 2021.08 Aug 15 2021
+# vmap work work 
+# Copying /pkgs/mentor/questa/2021.3_1/questasim/linux_x86_64/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 03:38:54 on Dec 26,2025
+# vlog -reportprogress 300 -sv -cover bcefs ece593_generator.sv ece593_driver.sv ece593_monitor.sv ece593_scoreboard.sv ece593_env.sv ece593_test.sv ece593_top.sv ece_transcation.sv ece593_top.sv 
+# -- Compiling package ece593_generator_sv_unit
+# -- Importing package mac_pkg
+# -- Compiling package ece593_driver_sv_unit
+# -- Compiling package ece593_monitor_sv_unit
+# -- Compiling package ece593_scoreboard_sv_unit
+# -- Compiling package ece593_env_sv_unit
+# -- Compiling package ece593_test_sv_unit
+# -- Compiling package ece593_top_sv_unit
+# -- Compiling module tb_ece593_mac
+# -- Compiling package ece_transcation_sv_unit
+# -- Compiling package ece593_top_sv_unit
+# ** Warning: ece593_top.sv(14): (vlog-2275) Existing package 'ece593_top_sv_unit' at line 14 will be overwritten.
+# -- Compiling module tb_ece593_mac
+# ** Warning: ece593_top.sv(16): (vlog-2275) Existing module 'tb_ece593_mac' at line 16 will be overwritten.
+# -- Compiling package ece593_top_sv_unit
+# -- Compiling module tb_ece593_mac
+# 
+# Top level modules:
+# 	tb_ece593_mac
+# End time: 03:38:54 on Dec 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 2
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 03:38:54 on Dec 26,2025
+# vlog -reportprogress 300 -sv ece593_interface.sv 
+# -- Compiling interface mac_if
+# 
+# Top level modules:
+# 	--none--
+# End time: 03:38:55 on Dec 26,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 03:38:55 on Dec 26,2025
+# vlog -reportprogress 300 -sv mac_pkg.sv 
+# -- Compiling package mac_pkg
+# 
+# Top level modules:
+# 	--none--
+# End time: 03:38:55 on Dec 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# QuestaSim-64 vlog 2021.3_1 Compiler 2021.08 Aug 15 2021
+# Start time: 03:38:55 on Dec 26,2025
+# vlog -reportprogress 300 -sv ece593_top.sv 
+# -- Compiling package ece593_top_sv_unit
+# -- Importing package mac_pkg
+# -- Compiling module tb_ece593_mac
+# 
+# Top level modules:
+# 	tb_ece593_mac
+# End time: 03:38:55 on Dec 26,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -coverage "+access+rwc" work.tb_ece593_mac -do "
+# 
+#   # Optional: open waveform window
+#   view wave
+#   add wave -recursive /*
+# 
+#   # Run the testbench to completion
+#   run -all
+# 
+#   # Save coverage data on exit
+#   coverage save covdata.ucdb -onexit
+# 
+#   # Generate RTL code coverage report (all code metrics)
+#   coverage report -codeAll -details -output code_coverage.rpt
+# 
+#   # Generate functional (covergroup) coverage report
+#   coverage report -cvg -details -output func_coverage.rpt
+#   coverage report -cvg -details -dump uncovered -output missing_bins.txt
+# 
+#   quit
+# " 
+# Start time: 03:38:55 on Dec 26,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading work.mac_if(fast)
+# Loading work.mac_pkg(fast)
+# Loading work.ece593_top_sv_unit(fast)
+# Loading work.tb_ece593_mac(fast)
+# Loading work.ece593_mac(fast)
+# 
+# 
+#   # Optional: open waveform window
+#   view wave
+#   add wave -recursive /*
+# 
+#   # Run the testbench to completion
+#   run -all
+# 
+#   # Save coverage data on exit
+#   coverage save covdata.ucdb -onexit
+# 
+#   # Generate RTL code coverage report (all code metrics)
+#   coverage report -codeAll -details -output code_coverage.rpt
+# 
+#   # Generate functional (covergroup) coverage report
+#   coverage report -cvg -details -output func_coverage.rpt
+#   coverage report -cvg -details -dump uncovered -output missing_bins.txt
+# 
+#   quit
+# 
+# (15000) Reset done, starting test...
+# [55000] [PASS] Scoreboard match   : x=31, w=221 => expected 6851, got 6851
+# [95000] [PASS] Scoreboard match   : x=36, w=208 => expected 14339, got 14339
+# [135000] [PASS] Scoreboard match   : x=156, w=87 => expected 27911, got 27911
+# [175000] [PASS] Scoreboard match   : x=218, w=103 => expected 50365, got 50365
+# [215000] [PASS] Scoreboard match   : x=56, w=15 => expected 51205, got 51205
+# [255000] [PASS] Scoreboard match   : x=142, w=185 => expected 11939, got 11939
+# [295000] [PASS] Scoreboard match   : x=63, w=48 => expected 14963, got 14963
+# [335000] [PASS] Scoreboard match   : x=251, w=117 => expected 44330, got 44330
+# [375000] [PASS] Scoreboard match   : x=101, w=145 => expected 58975, got 58975
+# [415000] [PASS] Scoreboard match   : x=81, w=116 => expected 2835, got 2835
+# [455000] [PASS] Scoreboard match   : x=155, w=186 => expected 31665, got 31665
+# [495000] [PASS] Scoreboard match   : x=51, w=124 => expected 37989, got 37989
+# [535000] [PASS] Scoreboard match   : x=98, w=73 => expected 45143, got 45143
+# [575000] [PASS] Scoreboard match   : x=129, w=100 => expected 58043, got 58043
+# [615000] [PASS] Scoreboard match   : x=178, w=220 => expected 31667, got 31667
+# [655000] [PASS] Scoreboard match   : x=138, w=59 => expected 39809, got 39809
+# [695000] [PASS] Scoreboard match   : x=72, w=168 => expected 51905, got 51905
+# [735000] [PASS] Scoreboard match   : x=184, w=89 => expected 2745, got 2745
+# [775000] [PASS] Scoreboard match   : x=158, w=57 => expected 11751, got 11751
+# [815000] [PASS] Scoreboard match   : x=121, w=182 => expected 33773, got 33773
+# [855000] [PASS] Scoreboard match   : x=72, w=55 => expected 37733, got 37733
+# [895000] [PASS] Scoreboard match   : x=196, w=58 => expected 49101, got 49101
+# [935000] [PASS] Scoreboard match   : x=24, w=10 => expected 49341, got 49341
+# [975000] [PASS] Scoreboard match   : x=237, w=245 => expected 41870, got 41870
+# [1015000] [PASS] Scoreboard match   : x=136, w=86 => expected 53566, got 53566
+# [1055000] [PASS] Scoreboard match   : x=7, w=135 => expected 54511, got 54511
+# [1095000] [PASS] Scoreboard match   : x=37, w=138 => expected 59617, got 59617
+# [1135000] [PASS] Scoreboard match   : x=91, w=87 => expected 1998, got 1998
+# [1175000] [PASS] Scoreboard match   : x=61, w=176 => expected 12734, got 12734
+# [1215000] [PASS] Scoreboard match   : x=77, w=168 => expected 25670, got 25670
+# [1255000] [PASS] Scoreboard match   : x=255, w=255 => expected 25159, got 25159
+# [1295000] [PASS] Scoreboard match   : x=255, w=10 => expected 27709, got 27709
+# [1335000] [PASS] Scoreboard match   : x=255, w=50 => expected 40459, got 40459
+# [1375000] [PASS] Scoreboard match   : x=255, w=100 => expected 423, got 423
+# [1415000] [PASS] Scoreboard match   : x=255, w=200 => expected 51423, got 51423
+# [1455000] [PASS] Scoreboard match   : x=10, w=255 => expected 53973, got 53973
+# [1495000] [PASS] Scoreboard match   : x=50, w=255 => expected 1187, got 1187
+# [1535000] [PASS] Scoreboard match   : x=100, w=255 => expected 26687, got 26687
+# [1575000] [PASS] Scoreboard match   : x=200, w=255 => expected 12151, got 12151
+# [1615000] [PASS] Scoreboard match   : x=0, w=10 => expected 12151, got 12151
+# [1655000] [PASS] Scoreboard match   : x=10, w=0 => expected 12151, got 12151
+# MONITOR: pass=41, fail=0
+# 
+# [1655000] ==== SCOREBOARD SUMMARY ====
+# [1655000] Transactions Run   : 41
+# [1655000] Transactions Passed: 41
+# [1655000] Transactions Failed: 0
+# [1655000] ====================================
+# [1695000] [PASS] Scoreboard match   : x=0, w=255 => expected 12151, got 12151
+# ** Note: $finish    : ece593_top.sv(50)
+#    Time: 1695 ns  Iteration: 1  Instance: /tb_ece593_mac
+# 1
+# Break at ece593_top.sv line 50
+# ** Warning: (vsim-19042) No matching item found for 'uncovered'.
+# ** Note: (vsim-17388) No matching coverage data found.
+# Saving coverage database on exit...
+# End time: 03:39:16 on Dec 26,2025, Elapsed time: 0:00:21
+# Errors: 0, Warnings: 1
